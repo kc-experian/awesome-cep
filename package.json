@@ -23,6 +23,6 @@
   },
   "homepage": "https://github.com/raniellyferreira/awesome-cep#readme",
   "dependencies": {
-    "axios": "^0.19.2"
+    "axios": "^1.11.0"
   }
 }
